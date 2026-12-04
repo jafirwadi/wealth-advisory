@@ -60,7 +60,7 @@ function CaseStudiesPage() {
             <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
               <div className="lg:col-span-4">
                 <div className="lg:sticky lg:top-28">
-                  <p className="inline-block rounded-full border border-gold px-3 py-1 text-[0.7rem] font-medium tracking-[0.14em] text-gold-deep uppercase">
+                  <p className="inline-block rounded-full border border-gold px-3 py-1 text-[0.825rem] font-medium tracking-[0.14em] text-gold-deep uppercase">
                     Illustrative scenario {index + 1}
                   </p>
                   <h2 id={`${study.id}-title`} className="mt-5 text-4xl leading-[1.1] sm:text-[2.75rem]">

@@ -175,7 +175,7 @@ function BookPage() {
                   />
                   <span
                     className={cn(
-                      "mt-3 flex items-center gap-1.5 text-[0.7rem] tracking-wide sm:text-xs",
+                      "mt-3 flex items-center gap-1.5 text-[0.825rem] tracking-wide sm:text-xs",
                       index === step ? "font-semibold text-foreground" : "text-muted-foreground",
                     )}
                   >

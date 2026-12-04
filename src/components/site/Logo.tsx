@@ -17,7 +17,7 @@ export function Logo({ className }: { className?: string }) {
       <CompassMark />
       <span className="flex flex-col leading-none">
         <span className="font-serif text-[1.45rem] font-semibold tracking-[0.16em]">MERIDIAN</span>
-        <span className="mt-1 text-[0.58rem] font-medium tracking-[0.34em] opacity-75">
+        <span className="mt-1 text-[0.705rem] font-medium tracking-[0.34em] opacity-75">
           WEALTH PARTNERS
         </span>
       </span>

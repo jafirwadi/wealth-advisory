@@ -116,7 +116,7 @@ function Index() {
             >
               <div className="flex items-baseline justify-between gap-4">
                 <p className="eyebrow">Portfolio insight</p>
-                <p className="text-[0.68rem] tracking-wide text-muted-foreground">Illustrative</p>
+                <p className="text-[0.805rem] tracking-wide text-muted-foreground">Illustrative</p>
               </div>
               <p className="mt-3 font-serif text-2xl leading-tight">Allocation by purpose, not by product</p>
               <div className="mt-5">

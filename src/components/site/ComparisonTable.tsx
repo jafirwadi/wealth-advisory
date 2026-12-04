@@ -70,7 +70,7 @@ export function ComparisonTable() {
                 <dd className="mt-2 leading-relaxed">{row.meridian}</dd>
               </div>
               <div className="p-4 pt-1">
-                <dt className="text-[0.72rem] font-medium tracking-[0.18em] text-muted-foreground uppercase">
+                <dt className="text-[0.845rem] font-medium tracking-[0.18em] text-muted-foreground uppercase">
                   Typical transactional relationship
                 </dt>
                 <dd className="mt-2 leading-relaxed text-muted-foreground">{row.typical}</dd>

@@ -35,7 +35,7 @@ use the editor.
 - Page copy lives in `src/content/*.ts` (services, articles, case studies, FAQs, legal, images); routes only render it. Why: firm-supplied text is edited in one place. The journal is a small fixed set; move it out of code if it keeps growing.
 - `src/content/guide.json` is the single source for the resources guide: the page renders it and the PDF in `public/guides/` is generated from it. Why: page and download must not drift; regenerate the PDF when the JSON changes.
 - Per-route metadata goes through `pageHead()` in `src/lib/seo.ts`. Why: consistent title pattern, canonical and Open Graph tags.
-- Photos render through `<Photo>` with a key from `src/content/images.ts`, using CDN asset pointers in `src/assets/photos/`; fonts use pointers in `src/assets/fonts/` via `public/fonts.css`. Why: responsive, optimized media without external hotlinks.
+- Photos render through `<Photo>` with a key from `src/content/images.ts`, using local responsive WebP files in `public/images/` with `import.meta.env.BASE_URL` paths for static hosting. Fonts use pointers in `src/assets/fonts/` via `public/fonts.css`.
 - Form schemas and booking date rules live in `src/lib/forms.ts`, covered by `src/test/site-rules.test.ts`; every form confirms through `SuccessDialog`. Why: one validation and confirmation pattern.
 - Firm-specific facts not yet verified are wrapped in `<Placeholder>`. Why: they are easy to find (`rg "<Placeholder"`) and replace before launch.
 - Service and article detail pages are single dynamic routes (`services.$slug.tsx`, `insights.$slug.tsx`). Why: adding an entry in content creates its page.
